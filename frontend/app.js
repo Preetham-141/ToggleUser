@@ -15,7 +15,7 @@ toggleBtn.addEventListener("click",()=>{
     else{
         UserImage.src = "https://static.vecteezy.com/system/resources/previews/046/409/821/non_2x/avatar-profile-icon-in-flat-style-male-user-profile-illustration-on-isolated-background-man-profile-sign-business-concept-vector.jpg";
         userName.innerHTML="Name: James";
-        gender.innerHTML="ender: Male";
+        gender.innerHTML="Gender: Male";
         male=true;
     }
 });
