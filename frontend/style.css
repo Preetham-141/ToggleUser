@@ -20,9 +20,23 @@ nav{
     width:95%;
     background-color: none;
     color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     border-bottom: 1px solid white;
-    padding-left: 1rem;
+    padding: 0 1rem;
 }
+
+nav a{
+    color:white;
+    text-decoration: none;
+    font-size: small;
+}
+
+nav a:hover{
+    transform: scale(1.05);
+}
+
 
 main{
     height:92%;
